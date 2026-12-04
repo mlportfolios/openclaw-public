@@ -1,0 +1,115 @@
+{
+  "accepted_at": "2026-10-31T04:06:28Z",
+  "historical_record": true,
+  "horizon": "monthly",
+  "id": "9fe481986e098d36531853b6",
+  "issued_at": "2026-10-31T03:57:35Z",
+  "member_delivery_independently_verified": false,
+  "minimum_delay_days": 30,
+  "public_after": "2026-11-30T04:06:28Z",
+  "rows": [
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.07042847004520446,
+      "ticker": "AMN"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.043373931892676375,
+      "ticker": "ANIK"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.0672177644760957,
+      "ticker": "CBRL"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.1494094211925489,
+      "ticker": "CDNA"
+    },
+    {
+      "action": "Exit",
+      "status": "EXIT",
+      "target_weight": 0.0,
+      "ticker": "CLMT"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.07398819411632593,
+      "ticker": "DAO"
+    },
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "DFTX"
+    },
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "DOCN"
+    },
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "FRO"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.08338889313936798,
+      "ticker": "KNSA"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.052415094446073895,
+      "ticker": "LFST"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.03803035193869731,
+      "ticker": "OSPN"
+    },
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "PSX"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.055763113679928145,
+      "ticker": "REPX"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.08825620816785702,
+      "ticker": "SLN"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.041716310068619304,
+      "ticker": "TEN"
+    }
+  ],
+  "schema": "accepted-public-receipts/v1",
+  "source_integrity": {
+    "accepted_snapshot_file_sha256": "e23c6cdb4b5f90bfb74f0fc764d9ed7788ebb25762142faf96347ce9ab80375f",
+    "artifact_sha256": "37d0f4d1c9f64462420777ffa4cebb2d77d6fabb85637a9b4815992c69eadb94"
+  },
+  "source_time_for_delay": "2026-10-31T03:57:35Z",
+  "weight_denominator": "model_portfolio"
+}
