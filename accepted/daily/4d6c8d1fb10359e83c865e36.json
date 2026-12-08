@@ -1,0 +1,115 @@
+{
+  "accepted_at": "2026-12-07T21:09:21Z",
+  "historical_record": true,
+  "horizon": "daily",
+  "id": "4d6c8d1fb10359e83c865e36",
+  "issued_at": "2026-12-07T14:43:03Z",
+  "member_delivery_independently_verified": false,
+  "minimum_delay_days": 1,
+  "public_after": "2026-12-08T21:09:21Z",
+  "rows": [
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "AMRX"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.04638655161736416,
+      "ticker": "BOX"
+    },
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "CON"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.00023706349751966674,
+      "ticker": "DCTH"
+    },
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "DOCU"
+    },
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "ETON"
+    },
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "EXPO"
+    },
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "FCN"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.07333756828257139,
+      "ticker": "HAE"
+    },
+    {
+      "action": "Hold",
+      "status": "ACTIVE",
+      "target_weight": 0.03326198651455527,
+      "ticker": "KNSA"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.026401273674115665,
+      "ticker": "NRC"
+    },
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "PVH"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.002333299068551559,
+      "ticker": "SGHT"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.016513432583664653,
+      "ticker": "SN"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.03716981786237974,
+      "ticker": "XERS"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.03245415048819126,
+      "ticker": "XNCR"
+    }
+  ],
+  "schema": "accepted-public-receipts/v1",
+  "source_integrity": {
+    "accepted_snapshot_file_sha256": "1456074cafa772ef61d3087f7e6a5eeff76fd3d9b313767b6e01ae03368678f4",
+    "artifact_sha256": "ab4a44eaee12bf5665c2909bd071cd1ef95c464f1fcb3a1c3ffc3a41bd43f393"
+  },
+  "source_time_for_delay": "2026-12-07T14:43:03Z",
+  "weight_denominator": "model_portfolio"
+}
