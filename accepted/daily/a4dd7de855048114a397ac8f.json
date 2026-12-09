@@ -1,0 +1,121 @@
+{
+  "accepted_at": "2026-12-08T08:26:55Z",
+  "historical_record": true,
+  "horizon": "daily",
+  "id": "a4dd7de855048114a397ac8f",
+  "issued_at": "2026-12-08T08:17:29Z",
+  "member_delivery_independently_verified": false,
+  "minimum_delay_days": 1,
+  "public_after": "2026-12-09T08:26:55Z",
+  "rows": [
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "AMRX"
+    },
+    {
+      "action": "Hold",
+      "status": "ACTIVE",
+      "target_weight": 0.03792029440273578,
+      "ticker": "BOX"
+    },
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "CON"
+    },
+    {
+      "action": "Hold",
+      "status": "ACTIVE",
+      "target_weight": 6.194780089320043e-06,
+      "ticker": "DCTH"
+    },
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "DOCU"
+    },
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "ETON"
+    },
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "EXPO"
+    },
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "FCN"
+    },
+    {
+      "action": "Hold",
+      "status": "ACTIVE",
+      "target_weight": 0.0173690272644647,
+      "ticker": "HAE"
+    },
+    {
+      "action": "Hold",
+      "status": "ACTIVE",
+      "target_weight": 0.0037750490763492333,
+      "ticker": "KNSA"
+    },
+    {
+      "action": "Hold",
+      "status": "ACTIVE",
+      "target_weight": 0.004219753482786481,
+      "ticker": "NRC"
+    },
+    {
+      "action": "Hold",
+      "status": "ACTIVE",
+      "target_weight": 0.0016196287987732987,
+      "ticker": "SGHT"
+    },
+    {
+      "action": "Hold",
+      "status": "ACTIVE",
+      "target_weight": 0.05793910473467915,
+      "ticker": "SN"
+    },
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "TFX"
+    },
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "TRUP"
+    },
+    {
+      "action": "Hold",
+      "status": "ACTIVE",
+      "target_weight": 0.02730177210869576,
+      "ticker": "XERS"
+    },
+    {
+      "action": "Hold",
+      "status": "ACTIVE",
+      "target_weight": 0.164893682894399,
+      "ticker": "XNCR"
+    }
+  ],
+  "schema": "accepted-public-receipts/v1",
+  "source_integrity": {
+    "accepted_snapshot_file_sha256": "a432e2ecb07a0af18b2fcaf624cd9c210cbec9935e72f6b4359a7cfaa08cc143",
+    "artifact_sha256": "4d0e41dfeb8dc637464a3b84f2be0e8383246555ce134bdd19bd41b3139de0f0"
+  },
+  "source_time_for_delay": "2026-12-08T08:17:29Z",
+  "weight_denominator": "model_portfolio"
+}

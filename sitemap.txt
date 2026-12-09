@@ -50,6 +50,7 @@ https://mlportfolios.github.io/openclaw-public/accepted/daily/90ed6c9eece005770e
 https://mlportfolios.github.io/openclaw-public/accepted/daily/9850ecaa9e0474394c4d02c2.html
 https://mlportfolios.github.io/openclaw-public/accepted/daily/9b2e30c3de4fbb5c79f64816.html
 https://mlportfolios.github.io/openclaw-public/accepted/daily/9efc31dfc8bfd2d5ff552ad0.html
+https://mlportfolios.github.io/openclaw-public/accepted/daily/a4dd7de855048114a397ac8f.html
 https://mlportfolios.github.io/openclaw-public/accepted/daily/a7fab44fdb58d8f7e86316ec.html
 https://mlportfolios.github.io/openclaw-public/accepted/daily/a8d3c9ca9a95014091ac1dc1.html
 https://mlportfolios.github.io/openclaw-public/accepted/daily/aa87fb14177bc4182d36d75a.html
@@ -190,9 +191,10 @@ https://mlportfolios.github.io/openclaw-public/daily/FCN.html
 https://mlportfolios.github.io/openclaw-public/daily/HAE.html
 https://mlportfolios.github.io/openclaw-public/daily/KNSA.html
 https://mlportfolios.github.io/openclaw-public/daily/NRC.html
-https://mlportfolios.github.io/openclaw-public/daily/PVH.html
 https://mlportfolios.github.io/openclaw-public/daily/SGHT.html
 https://mlportfolios.github.io/openclaw-public/daily/SN.html
+https://mlportfolios.github.io/openclaw-public/daily/TFX.html
+https://mlportfolios.github.io/openclaw-public/daily/TRUP.html
 https://mlportfolios.github.io/openclaw-public/daily/XERS.html
 https://mlportfolios.github.io/openclaw-public/daily/XNCR.html
 https://mlportfolios.github.io/openclaw-public/daily/index.html
