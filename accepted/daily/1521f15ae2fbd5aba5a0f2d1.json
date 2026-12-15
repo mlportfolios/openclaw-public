@@ -1,0 +1,109 @@
+{
+  "accepted_at": "2026-12-14T09:12:32Z",
+  "historical_record": true,
+  "horizon": "daily",
+  "id": "1521f15ae2fbd5aba5a0f2d1",
+  "issued_at": "2026-12-14T09:01:18Z",
+  "member_delivery_independently_verified": false,
+  "minimum_delay_days": 1,
+  "public_after": "2026-12-15T09:12:32Z",
+  "rows": [
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "BMBL"
+    },
+    {
+      "action": "Hold",
+      "status": "ACTIVE",
+      "target_weight": 0.0003107087450926874,
+      "ticker": "DCTH"
+    },
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "ETON"
+    },
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "FCN"
+    },
+    {
+      "action": "Hold",
+      "status": "ACTIVE",
+      "target_weight": 0.017539591833101092,
+      "ticker": "HAE"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.01141883402238648,
+      "ticker": "KOD"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.06305865977138743,
+      "ticker": "LILA"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.01747065632706239,
+      "ticker": "LILAK"
+    },
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "OLLI"
+    },
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "OPCH"
+    },
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "PRCH"
+    },
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "SARO"
+    },
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "TFX"
+    },
+    {
+      "action": "Exit",
+      "status": "EXIT",
+      "target_weight": 0.0,
+      "ticker": "XNCR"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.0016538710779905425,
+      "ticker": "YEXT"
+    }
+  ],
+  "schema": "accepted-public-receipts/v1",
+  "source_integrity": {
+    "accepted_snapshot_file_sha256": "8558f8c4caadea2b7143b0e8705cc73c71246d0a01ee281bb98f6791b3e391d6",
+    "artifact_sha256": "25aa4bb1c362e5cb13f30e30dcfec156dd2045fa7a8f1657fd54cff8b94332b6"
+  },
+  "source_time_for_delay": "2026-12-14T09:01:18Z",
+  "weight_denominator": "model_portfolio"
+}
