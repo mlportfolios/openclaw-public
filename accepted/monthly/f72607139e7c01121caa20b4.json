@@ -1,0 +1,115 @@
+{
+  "accepted_at": "2026-12-01T05:59:55Z",
+  "historical_record": true,
+  "horizon": "monthly",
+  "id": "f72607139e7c01121caa20b4",
+  "issued_at": "2026-12-01T05:50:50Z",
+  "member_delivery_independently_verified": false,
+  "minimum_delay_days": 30,
+  "public_after": "2026-12-31T05:59:55Z",
+  "rows": [
+    {
+      "action": "Exit",
+      "status": "EXIT",
+      "target_weight": 0.0,
+      "ticker": "CDNA"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.05897315782214071,
+      "ticker": "CYRX"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.12629054532209338,
+      "ticker": "DCTH"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.08357185712267853,
+      "ticker": "DDI"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.09756227948276235,
+      "ticker": "ETON"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.038293621950727295,
+      "ticker": "FOSL"
+    },
+    {
+      "action": "Hold",
+      "status": "ACTIVE",
+      "target_weight": 0.0469594628160688,
+      "ticker": "KNSA"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.0706710427401604,
+      "ticker": "KYMR"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.05781481363111339,
+      "ticker": "MLAB"
+    },
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "NCBDY"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.04102590513146507,
+      "ticker": "PUBM"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.05304858321913136,
+      "ticker": "RSKD"
+    },
+    {
+      "action": "Hold",
+      "status": "ACTIVE",
+      "target_weight": 0.034734949256133255,
+      "ticker": "SLN"
+    },
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "TBI"
+    },
+    {
+      "action": "Withheld",
+      "status": "WITHHELD",
+      "target_weight": 0.0,
+      "ticker": "VCTR"
+    },
+    {
+      "action": "Buy",
+      "status": "ACTIVE",
+      "target_weight": 0.11229659881951734,
+      "ticker": "XNCR"
+    }
+  ],
+  "schema": "accepted-public-receipts/v1",
+  "source_integrity": {
+    "accepted_snapshot_file_sha256": "21a336ecee0f83a07602aefc104411e21c9e8059152feee1f10005d295a649c6",
+    "artifact_sha256": "ed10a12eba3fb01e2d79f26090a7afbadb4c0c6877c2ea184298786f0fd2ec63"
+  },
+  "source_time_for_delay": "2026-12-01T05:50:50Z",
+  "weight_denominator": "model_portfolio"
+}
